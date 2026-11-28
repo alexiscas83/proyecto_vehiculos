@@ -30,3 +30,6 @@ Desde la carpeta del proyecto, con un entorno virtual activo:
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
+## Aplicación publicada
+
+[Ver aplicación en Render](https://proyecto-vehiculos-alexis.onrender.com/)
